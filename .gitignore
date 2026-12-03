@@ -1,0 +1,11 @@
+target/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+.metadata/
+.settings/
+.classpath
+.project
+data/*
+!data/.gitkeep
